@@ -1,0 +1,266 @@
+
+
+body{
+  font-family:Playfair;
+	
+}
+.Container{
+  width: 1200px;
+	margin: Auto;
+  Height:Auto;
+  border-top-left-radius: 5px;
+  background-color: #2F4F4F;
+  border-bottom-left-radius: 5px;
+   border-bottom-right-radius: 5px;
+  
+}
+
+.Nav{
+  background-color: #5F9EA0;
+  border-style: inherit;
+  border-top: 5px;
+  position:relative;
+  height: 56px;
+  margin-top: -8px;
+}
+.Nav ul {
+  list-style-type: none;
+  margin-left: 597px;
+  width: auto;
+  padding: 5px;
+  overflow: hidden;
+  background-color: #2F4F4F;
+  border-top-left-radius: 5px;
+  margin-top: -53px;
+  
+}
+
+.Nav li {
+  float: left;
+  border-right: 1px solid #bbb;
+  height: 45px;
+  
+}
+
+.Nav li:last-child {
+  border-right: none;
+}
+
+.Nav li a {
+  display: flex;
+  color: #ADD8E6;
+  text-align: center;
+  padding: 14px 19px;
+  text-decoration: none;
+ 
+}
+
+.Nav li a:hover {
+  background-color: #ADD8E6;
+  color: black;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  
+}
+
+li a.active {
+  background-color:#569b9b;
+  color: black;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+
+li a:hover:not(.active) {
+  background-color: #ADD8E6;
+  color: black;
+}
+
+.Name{
+  Padding: 200px 25px;
+  margin-left: 100px;
+  color: #ADD8E6;
+}
+
+.Name h1:hover{
+  color:aliceblue;
+}
+
+.Name h4:hover{
+  color:aliceblue;
+}
+
+.Name h5:hover{
+  color:aliceblue;
+}
+
+.Name button{
+  border-radius: 10px;
+  padding:10px;
+  background-color: #ADD8E6;
+  color: #2F4F4F;
+}
+
+.Name button:hover{
+  background-color: #008080;
+  color:white;
+}
+
+/*About Me*/
+
+.Profile{
+    padding:120px 25px;
+    Width:700px;
+   
+    color: #ADD8E6;
+    
+    margin-left: 450px;
+}
+
+.Profile .Aboutme{
+    Width:500px;
+    margin-left: 100px;
+}
+
+.Profile h3{
+    opacity: 0.2;
+    color: black;
+    font-size: 65px;
+    margin-top: -90px;
+    text-align: center;
+    
+}
+
+.Profile h1{
+    text-align: center;
+    
+}
+
+.Profile p{
+    margin-top: -50px;
+    text-align: justify;
+    line-height: 150%;
+}
+
+.PersonalInfos{
+    padding:30px 20px;
+    Width:600px;
+    margin: auto;
+    color: #ADD8E6;
+    
+}
+
+.PersonalInfos ul{
+  
+  margin-top: -30px;
+  line-height: 30px;
+  color: #ADD8E6;
+  list-style-type: none;
+  
+}
+
+
+span {
+  display: inline-block;
+  vertical-align:middle;
+  color:#ADD8E6;
+  width: 0;
+  overflow: hidden;
+  white-space:nowrap;
+  transition:width .5s linear;
+  line-height: 250%;
+  
+}
+li:hover span {
+  width: 300px;
+  font-weight: bold;
+}
+
+.text{
+  display:flex;
+  font-size: 34px;
+  font-weight: bold;
+  font-family:Copperplate, Papyrus, fantasy;
+  color: white;
+  -webkit-box-reflect: below -20px linear-gradient(transparent, #211e1e2e);
+  width: 350px;
+  margin-left: 120px;
+  
+}
+
+.text div{
+  animation: text-bounce 1s infinite;
+}
+
+.text div:nth-of-type(1){
+  animation-delay: 0.1s;
+}
+.text div:nth-of-type(2){
+  animation-delay: 0.2s;
+}
+.text div:nth-of-type(3){
+  animation-delay: 0.3s;
+}
+.text div:nth-of-type(4){
+  animation-delay: 0.4s;
+}
+.text div:nth-of-type(5){
+  animation-delay: 0.5s;
+}
+.text div:nth-of-type(6){
+  animation-delay: 0.6s;
+}
+.text div:nth-of-type(7){
+  animation-delay: 0.7s;
+}
+.text div:nth-of-type(8){
+  animation-delay: 0.8s;
+}
+.text div:nth-of-type(9){
+  animation-delay: 0.9s;
+}
+.text div:nth-of-type(10){
+  animation-delay: 0.10s;
+}
+.text div:nth-of-type(11){
+  animation-delay: 0.11s;
+}
+
+@keyframes text-bounce{
+  0%,40%,100%{
+    transform: translateY(0);
+  }
+  20%{
+    transform: translateY(-20px);
+  }
+}
+
+.name .text{
+  margin-top: -180px;
+  
+}
+
+.img img{
+  width:400px;
+  height:400px;
+  margin-left: 50px;
+  margin-top: -900px;
+  
+}
+.img img {
+  --_g: 10%/45% 45% no-repeat conic-gradient(#000 0 0);
+  mask: 
+    left   var(--_i,) top    var(--_g),
+    bottom var(--_i,) left   var(--_g),
+    top    var(--_i,) right  var(--_g),
+    right  var(--_i,) bottom var(--_g);
+  filter: grayscale();
+  transition: .3s linear;
+  cursor: pointer;
+  position: fixed;
+  
+}
+.img img:hover {
+  --_i: 10%;
+  filter: grayscale(0);
+  
+}

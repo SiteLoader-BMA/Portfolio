@@ -1,0 +1,315 @@
+body{
+  font-family:Playfair;
+	
+}
+.Container{
+  width: 1200px;
+	margin: Auto;
+  Height:2000px;
+  
+  background-color: #2F4F4F;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+}
+
+.Nav{
+  background-color: #5F9EA0;
+  border-style: inherit;
+  border-top: 5px;
+  position: relative;
+  height: 56px;
+  margin-top: -8px;
+}
+.Nav ul {
+  list-style-type: none;
+  margin-left: 597px;
+  width: auto;
+  padding: 5px;
+  overflow: hidden;
+  background-color: #2F4F4F;
+  border-top-left-radius: 5px;
+  margin-top: -53px;
+  
+}
+
+.Nav li {
+  float: left;
+  border-right: 1px solid #bbb;
+  height: 45px;
+  
+}
+
+.Nav li:last-child {
+  border-right: none;
+}
+
+.Nav li a {
+  display: flex;
+  color: #ADD8E6;
+  text-align: center;
+  padding: 14px 19px;
+  text-decoration: none;
+ 
+}
+
+.Nav li a:hover {
+  background-color: #ADD8E6;
+  color: black;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+
+li a.active {
+  background-color:#569b9b;
+  color: black;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  
+}
+
+li a:hover:not(.active) {
+  background-color: #ADD8E6;
+  color: black;
+}
+
+.Name{
+  Padding: 200px 25px;
+  margin-left: 100px;
+  color: #ADD8E6;
+}
+
+.Name h1:hover{
+  color:aliceblue;
+}
+
+.Name h4:hover{
+  color:aliceblue;
+}
+
+.Name h5:hover{
+  color:aliceblue;
+}
+
+/*Resume*/
+
+.Resumebox{
+    padding:120px 150px;
+    Width:800px;
+    color: #ADD8E6;
+    margin-left: 50px;
+    height:auto;
+}
+
+.Resumebox .resume{
+    Width:1000px;
+    margin-left: -90px;
+}
+
+.resume h3{
+    opacity: 0.2;
+    color: black;
+    font-size: 45px;
+    margin-top: -75px;
+    text-align: center;
+}
+
+.resume h1{
+    text-align: center;
+}
+
+.icon{
+  margin-left: -120px;
+  word-spacing: 5px;
+  
+}
+.icon h4{
+  display: inline;
+}
+
+
+
+.icon i.bi.bi-briefcase-fill{
+
+    padding: 12px 11px;
+    
+}
+
+
+.icon i{
+    font-size: 25px;
+    background: #5F9EA0;
+    border-radius: 50%;
+    color: #2F4F4F;
+    border-color: white;
+    border-style: groove;
+}
+
+span.company-name{
+    text-transform: uppercase;
+    font-size: 10px;
+    padding: 15px 15px;
+    background: #ADD8E6;
+    color: #2F4F4F;
+    border-radius: 5%;
+    
+}
+
+.duties{
+  margin-left: -60px;
+  margin-top: 30px;
+  text-align: justify;
+  width: 450px;
+  word-spacing: -0.5px;
+  
+}
+
+.duties li p{
+  word-spacing: -1.5px;
+  margin-left: 15px;
+  margin-top: -18px;
+}
+
+.duties h4{
+  word-spacing: 3px;
+  
+}
+/*Education*/
+
+.Educationbox{
+  padding:120px 150px;
+    Width:280px;
+    color: #ADD8E6;
+    margin-left: 640px;
+    height:auto;
+   margin-top: -1480px;
+   
+  
+}
+
+span.school-name{
+   text-transform: uppercase;
+    font-size: 10px;
+    padding: 15px 15px;
+    background: #ADD8E6;
+    color: #2F4F4F;
+    border-radius: 7%;
+    
+}
+
+.icon i.bi.bi-mortarboard-fill{
+  padding: 12px 11px;
+}
+
+.Skills{
+  
+  margin-top: -930px;
+  
+}
+
+.Skills h3{
+    opacity: 0.2;
+    color: black;
+    font-size: 45px;
+    margin-top: -75px;
+    text-align: center;
+}
+
+.Skills h1{
+    text-align: center;
+    color: #ADD8E6;
+    margin-top: 570px;
+}
+
+.Skill{
+  width: 450px;
+  
+ 
+ border-radius: 5px;
+}
+
+.progress {
+  width: 100%;
+  background-color: #ADD8E6;
+  border-radius: 5px;
+  
+  
+}
+
+.progress-bar{
+  background-color: black;
+  color: #5F9EA0;
+  border-radius: 5px;
+  padding:1px 2px;
+  
+}
+
+
+
+.skill-bar .skill{
+  float: left;
+  margin-left: 150px;
+  
+}
+
+.text{
+  display:flex;
+  font-size: 34px;
+  font-weight: bold;
+  font-family:Copperplate, Papyrus, fantasy;
+  color: white;
+  -webkit-box-reflect: below -20px linear-gradient(transparent, #211e1e2e);
+  width: 350px;
+  margin-left: 120px;
+  
+}
+
+.text div{
+  animation: text-bounce 1s infinite;
+}
+
+.text div:nth-of-type(1){
+  animation-delay: 0.1s;
+}
+.text div:nth-of-type(2){
+  animation-delay: 0.2s;
+}
+.text div:nth-of-type(3){
+  animation-delay: 0.3s;
+}
+.text div:nth-of-type(4){
+  animation-delay: 0.4s;
+}
+.text div:nth-of-type(5){
+  animation-delay: 0.5s;
+}
+.text div:nth-of-type(6){
+  animation-delay: 0.6s;
+}
+.text div:nth-of-type(7){
+  animation-delay: 0.7s;
+}
+.text div:nth-of-type(8){
+  animation-delay: 0.8s;
+}
+.text div:nth-of-type(9){
+  animation-delay: 0.9s;
+}
+.text div:nth-of-type(10){
+  animation-delay: 0.10s;
+}
+.text div:nth-of-type(11){
+  animation-delay: 0.11s;
+}
+
+@keyframes text-bounce{
+  0%,40%,100%{
+    transform: translateY(0);
+  }
+  20%{
+    transform: translateY(-20px);
+  }
+}
+
+.name .text{
+  margin-top: -180px;
+}
